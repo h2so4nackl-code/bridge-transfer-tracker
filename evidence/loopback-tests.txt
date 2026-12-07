@@ -1,0 +1,20 @@
+test_aborted_source_and_bridge_are_distinct (test_tracker.CLI.test_aborted_source_and_bridge_are_distinct) ... ok
+test_ambiguous_forward_never_guesses (test_tracker.CLI.test_ambiguous_forward_never_guesses) ... ok
+test_amount_match_alone_is_not_link (test_tracker.CLI.test_amount_match_alone_is_not_link) ... ok
+test_bound_range_discovers_receipt_but_empty_is_not_failure (test_tracker.CLI.test_bound_range_discovers_receipt_but_empty_is_not_failure) ... ok
+test_exact_shellnet_causal_path (test_tracker.CLI.test_exact_shellnet_causal_path) ... ok
+test_http_refusal_not_labeled_not_found (test_tracker.CLI.test_http_refusal_not_labeled_not_found) ... ok
+test_matching_payout_still_depends_on_binding (test_tracker.CLI.test_matching_payout_still_depends_on_binding) ... ok
+test_missing_receipt_and_failed_receipt (test_tracker.CLI.test_missing_receipt_and_failed_receipt) ... ok
+test_not_visible_is_not_failed (test_tracker.CLI.test_not_visible_is_not_failed) ... ok
+test_second_block_wrong_source (test_tracker.CLI.test_second_block_wrong_source) ... ok
+test_unfinalized_and_noncanonical (test_tracker.CLI.test_unfinalized_and_noncanonical) ... ok
+test_wrong_binding_origin_and_wrong_digest (test_tracker.CLI.test_wrong_binding_origin_and_wrong_digest) ... ok
+test_wrong_chain_rpc_is_refused_before_receipt (test_tracker.CLI.test_wrong_chain_rpc_is_refused_before_receipt) ... ok
+test_wrong_recipient_or_value_rejected (test_tracker.CLI.test_wrong_recipient_or_value_rejected) ... ok
+test_default_and_fixture_constraints (test_tracker.Policy.test_default_and_fixture_constraints) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.524s
+
+OK

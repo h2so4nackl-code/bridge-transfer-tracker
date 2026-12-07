@@ -1,0 +1,4 @@
+{
+  "reported_chain_id": 421614,
+  "scope": "only eth_chainId; no live withdrawal traced"
+}
